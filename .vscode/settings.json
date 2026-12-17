@@ -1,0 +1,41 @@
+{
+    "workbench.startupEditor": "none",
+    "cSpell.enabled": true,
+    "editor.fontSize": 15,
+    "editor.rulers": [80],
+    "git.autofetch": false,
+    "explorer.compactFolders": false,
+    "code-runner.runInTerminal": true,
+    "code-runner.clearPreviousOutput": true,
+    "code-runner.executorMap": {
+        "python": "cls ; python -u",
+    },
+    "code-runner.ignoreSelection": true,
+    "[python]": {
+        "editor.formatOnType": true
+    },
+    "intelephense.diagnostics.undefinedMethods": false,
+    "workbench.colorTheme": "Night Owl",
+    "liveServer.settings.donotShowInfoMsg": true,
+    "codeium.enableConfig": {
+        "*": true
+    },
+    "[html]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[typescript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[json]": {
+        "editor.defaultFormatter": "vscode.json-language-features"
+    },
+    "git.confirmSync": false,
+    "workbench.iconTheme": "material-icon-theme",
+    "python.defaultInterpreterPath": "python",
+    "diffEditor.codeLens": true,
+    "geminicodeassist.inlineSuggestions.enableAuto": false,
+    "debug.breakpointsView.presentation": "tree",
+    "[jsonc]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    }
+}
